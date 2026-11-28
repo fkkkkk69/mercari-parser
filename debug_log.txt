@@ -1,19 +1,6 @@
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
-item: ヒステリックグラマー　HYSTERIC GLAMOUR ドッ kw=hysteric glamour price=7500
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: hysteric glamour スカルベリーパーカー kw=hysteric glamour price=20000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 4529M【オーバーサイズ】ヒステリックグラマー☆刺繍 ギタ kw=hysteric glamour price=46000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: HYSTERICGLAMOUR ヒステリックグラマー N3B kw=hysteric glamour price=11800
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1982,19 @@ item: 【vintage】HYSTERIC GLAMOUR 長袖シャ kw=hysteric glamour price=8180
     vs 2034814464 -> False
     vs 934301278 -> False
 item: HYSTERIC GLAMOUR レザーチョーカー kw=hysteric glamour price=11000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-11-28 22:31:28 UTC ===
+new items: 2, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: L.G.B. Super Sonic Vibration グ kw=lgb price=14800
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: ★HYSTERIC GLAMOUR★ガールプリントスウェット kw=hysteric glamour price=14000
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
