@@ -2,28 +2,6 @@
     vs 2034814464 -> False
     vs 934301278 -> True
     notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: rickowens mounten hoodie ブラック  kw=rick owens price=44000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 美品 リックオウエンス ダークシャドウ 25SS GETH  kw=rick owens price=64600
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: HYSTERIC GLAMOUR Tシャツ ホワイト Sサイ kw=hysteric glamour price=6300
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: 【雰囲気抜群❗️】90's HYSTERIC GLAMOUR kw=hysteric glamour price=15800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: HYSTERIC GLAMOUR ボア スタジャン ネイビー kw=hysteric glamour price=4800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
 item: HYSTERIC／ヒステリック✴️ジーンズ　デニム　サイケデ kw=hysteric glamour price=4500
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1973,28 @@ item: L.G.B. バックプリント 長袖カットソー kw=lgb price=15800
     vs 2034814464 -> False
     vs 934301278 -> False
 item: HYSTERIC GLAMOUR チェック柄 ボアトレーナー kw=hysteric glamour price=8300
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-11-28 23:01:26 UTC ===
+new items: 4, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: 09awUNDERCOVER アンダーカバーイヤーマフ 耳あ kw=undercover price=8000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: 最安値　Rick Owens DRKSHDW キャップ　リッ kw=rick owens price=16500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens PETER JKT kw=rick owens price=135000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 【新品未使用】HYSTERIC GLAMOUR スタッズ 三 kw=hysteric glamour price=23800
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
