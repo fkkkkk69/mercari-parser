@@ -1,27 +1,4 @@
     vs 934301278 -> False
-item: L.G.B. ルグランブルー 長袖 カットソー ロングスリー kw=lgb price=22500
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: HYSTERIC GLAMOUR レコードバッグ トート　　 kw=hysteric glamour price=3345
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: HYSTERIC GLAMOUR ドッグタグネックレス 小袋 kw=hysteric glamour price=6999
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: HYSTERIC GLAMOUR ハンカチ 新品 kw=hysteric glamour price=1980
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: ヒステリックグラマー THE STAR WOMAN Prin kw=hysteric glamour price=13700
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: ヒステリックグラマー　ウーマン　編み込みニット黒　Sサイズ kw=hysteric glamour price=18000
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1994,6 +1971,29 @@ item: Rick Owens DRKSHDW 40 kw=rick owens price=70000
     vs 2034814464 -> False
     vs 934301278 -> False
 item: Y2K 冬物ヒステリックグラマーSTARteam sup H kw=hysteric glamour price=6777
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+=== run at 2026-11-30 08:16:23 UTC ===
+new items: 4, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: 09 AW 本人期 NUMBER (N)INE 大判ストール kw=number (n)ine price=42000
+    vs 1444559584 -> True
+    notify result: ok
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens FOG BOXERS ラムレザーパンツ kw=rick owens price=3000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens MEGA BUMPER GEOBASK kw=rick owens price=157000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR ミリタリーシャツ 長袖 カ kw=hysteric glamour price=5000
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> True
