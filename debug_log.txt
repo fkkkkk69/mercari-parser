@@ -1,26 +1,3 @@
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Rick Owens Dr.Martens MEGALACE kw=rick owens price=89500
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: (着画)rick owens風　コーティングブーツカットパン kw=rick owens price=11000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: リックオウエンス　rick owens SIZE46 kw=rick owens price=220000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: hyde着系　BPN. LGBコーティングデニム　フレアif kw=lgb price=40000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: HYSTERIC GLAMOUR チェック柄 kw=hysteric glamour price=5420
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
 item: 4574M【豪華刺繍ロゴ】ヒステリックグラマー☆ヒスガール  kw=hysteric glamour price=31000
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1972,29 @@ item: K*m様 HYSTERIC GLAMOUR スウェット ブラ kw=hysteric glamour price=1
     vs 2034814464 -> False
     vs 934301278 -> False
 item: Y2K❤️90s HYSTERIC GLAMOUR ヴィクセ kw=hysteric glamour price=29900
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-01 00:01:28 UTC ===
+new items: 4, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: アンダーカバーundercover コーチジャケット kw=undercover price=8000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: UNDERCOVER(アンダーカバー)メタルプレートロゴ マ kw=undercover price=20900
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: ヒステリックグラマー　トートバック kw=hysteric glamour price=3000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: HYSTERIC GLAMOUR ジップアップパーカー L kw=hysteric glamour price=22222
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
