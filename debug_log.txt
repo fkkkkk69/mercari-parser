@@ -1,44 +1,4 @@
     vs 934301278 -> False
-item: 超希少 初期 正規品 美品Rick Owens Geodun kw=rick owens price=385000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Rick Owens DRKSHDW ポッズ カモフラ 美中 kw=rick owens price=65800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: リックオウエンス  25AW  RU01E5283JA トミ kw=rick owens price=50274
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 【RICK OWENS】 BOLAN BOOTCUT WAX kw=rick owens price=93000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 極美品【レア】Rick Owens LARRY FOGPOC kw=rick owens price=105000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: RICK OWENS BEATLE MEGA TRACTOR kw=rick owens price=160000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: リックオウエンス　ジオバスケット　ハイカットスニーカー　スエ kw=rick owens price=144400
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Rick Owens Tシャツ・カットソー メンズ 【古着】 kw=rick owens price=36630
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: リックオウエンス Rick owens RU20F3375- kw=rick owens price=55600
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Rick Owens(リックオウエンス)25AW TOMMY kw=rick owens price=22715
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: Rick Owens(リックオウエンス)24AW JUMBO kw=rick owens price=17600
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1998,3 +1958,43 @@ item: 極美品 ヒステリックグラマー ヒスガール ニット カー�
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
+=== run at 2026-12-02 04:31:28 UTC ===
+new items: 8, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: 人気【NUMBER(N)INE】ペンキ×ダメージ加工 デニム kw=number (n)ine price=11000
+    vs 1444559584 -> True
+    notify result: ok
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: UNDERCOVER ADIEU PARIS アンダーカバー kw=undercover price=20000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: GUドライポンチグラフィックT UNDERCOVER kw=undercover price=600
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: Rick Owens ALICE STROBE SHIRT  kw=rick owens price=380000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens BOLANS BOOTCUT デニムパ kw=rick owens price=99999
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: レオパード柄 コート kw=hysteric glamour price=8890
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 4612M【XL】ヒステリックグラマー☆総柄 ヒスガール 豪 kw=hysteric glamour price=31000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR CAMERA CLUB レ kw=hysteric glamour price=5555
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
