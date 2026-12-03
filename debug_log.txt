@@ -1,28 +1,3 @@
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: ナンバーナイン NUMBER (N)INE S07-NJ00 kw=number nine price=50600
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: NUMBER (N)INE(ナンバーナイン)NEW ORDE kw=number nine price=30701
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 【中古】 ナンバー・ナイン あの夜の相手は誰? 全2巻 完結 kw=number nine price=537
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: ナンバーナイン No.9 Comics 遮二無二 ギャップの kw=number nine price=825
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: UNDERCOVERアンダーカバー　スタッズクラッチバッグレ kw=undercoverism price=28000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
     vs 934301278 -> False
 item: RICK OWENS DRKSHDW トートバッグ kw=rick owens price=3200
     vs 1444559584 -> False
@@ -1995,6 +1970,31 @@ item: HYSTERIC GLAMOUR WICKED Tシャツ M kw=hysteric glamour price=4700
     vs 934301278 -> True
     notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
 item: 【未使用】HYSTERIC GLAMOUR スタジャン kw=hysteric glamour price=37000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-03 02:01:24 UTC ===
+new items: 5, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: UNDERCOVER JUN TAKAHASHI スウェット kw=undercover price=11000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick owens geobasket megabumpe kw=rick owens price=90000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 新品　Rick Owens風 × Crocs サンダル ブラ kw=rick owens price=5300
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 新品リックオウエンスBOLAN BOOTCUT30 kw=rick owens price=68500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: hyde着系　LGBコーティングデニム　ifsixwasni kw=lgb price=298000
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
