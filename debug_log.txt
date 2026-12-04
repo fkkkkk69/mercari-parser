@@ -1,17 +1,3 @@
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: アンダーカバー UNDERCOVER 初期 SKATETHI kw=undercover price=13410
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: JONIO愛用 GYAKUSOU ギャクソウ ナイキ アンダ kw=undercover price=9900
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: リックオウエンス 無地 トートバッグ ブラック kw=rick owens price=5555
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: 【非売品！】ヒステリックグラマー20周年 ピンバッジ2種＆ポ kw=hysteric glamour price=5200
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1998,3 +1984,17 @@ item: HYSTERIC GLAMOUR ピック ネックレス kw=hysteric glamour price=7000
     vs 2034814464 -> False
     vs 934301278 -> True
     notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+=== run at 2026-12-04 01:16:34 UTC ===
+new items: 2, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: NUMBER(N)INE 2008AW ポートランド期クロッ kw=number (n)ine price=20000
+    vs 1444559584 -> True
+    notify result: ok
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: archive UNDERCOVER foodie the  kw=undercover price=35000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
