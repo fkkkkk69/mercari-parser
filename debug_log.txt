@@ -1,28 +1,3 @@
-    vs 934301278 -> False
-=== run at 2026-12-04 11:31:26 UTC ===
-new items: 14, subscribers: 3
-  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
-  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
-  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
-item: n(n) BY NUMBER (N)INE ボンバージャケッ kw=number (n)ine price=23333
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: NUMBER(N)INE ニットTシャツ　ジョージ期 kw=number nine price=12200
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Number i ジップアップフーディー kw=number nine price=29000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: NUMBER (N)INE 総柄 長袖カットソー サイズ1 kw=number nine price=7800
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
 item: NUMBER(N)INE ナンバーナイン 07AW レッグウ kw=number nine price=10000
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1970,31 @@ item: HYSTERIC GLAMOUR レザーパーカー ネイビー　 kw=hysteric glamour
     vs 2034814464 -> False
     vs 934301278 -> False
 item: ヒステリックグラマー　スタジャン　デニム kw=hysteric glamour price=26600
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-04 23:46:24 UTC ===
+new items: 5, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: LGB ルグランブルー　コーティングジャケット kw=lgb price=62000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: NAPE_ タキシードシャツ ブラウス LGB IFSIXW kw=lgb price=9900
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: ヒステリックグラマー　HYSTERIC　GLAMOUR　キャ kw=hysteric glamour price=11980
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR ジップアップジャケット ワ kw=hysteric glamour price=13000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 【レア】ヒステリックグラマー×ロッキーマウンテンフェザーベッ kw=hysteric glamour price=250000
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
