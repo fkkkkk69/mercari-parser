@@ -1,12 +1,3 @@
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: ヒステリックグラマー エックスガール ボア ブルゾン ルチロ kw=hysteric glamour price=50800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-=== run at 2026-12-05 08:46:20 UTC ===
-new items: 13, subscribers: 3
-  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
   sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
   sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
 item: NUMBER (N)INE ガーメントケース kw=number (n)ine price=3000
@@ -1995,6 +1986,15 @@ item: HYSTERIC GLAMOUR ヒステリックグラマー 美品 kw=hysteric glamour
     vs 2034814464 -> False
     vs 934301278 -> False
 item: 新品未使用！ヒステリックグラマー　ロゴスタッズ　レザー　三つ kw=hysteric glamour price=20000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-05 20:16:21 UTC ===
+new items: 1, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: Rick Owens リックオウエンス ハイネック レザージ kw=rick owens price=158000
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
