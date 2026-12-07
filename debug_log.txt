@@ -1,21 +1,3 @@
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: share spirit タキシード シャツ LGB イフシ kw=lgb price=25000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: LGB ルグランブルー  COCOON-SKY サングラスケ kw=lgb price=18600
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: HYSTERIC GLAMOUR Tシャツ ブラック L kw=hysteric glamour price=4000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: 激レア☆希少☆ヒステリックグラマーENDLESS PARTY kw=hysteric glamour price=19800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
     vs 934301278 -> False
 item: ヒステリックグラマー アクセサリー HYSTERIC GLA kw=hysteric glamour price=9980
     vs 1444559584 -> False
@@ -1998,3 +1980,21 @@ item: HYSTERIC GLAMOUR HYS LIGHT コーデ kw=hysteric glamour price=6500
     vs 2034814464 -> False
     vs 934301278 -> True
     notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+=== run at 2026-12-07 01:16:28 UTC ===
+new items: 3, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: NUMBER (N)INE ピンバッジ 3個セット kw=number (n)ine price=3000
+    vs 1444559584 -> True
+    notify result: ok
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens似 メガバンパー ジオバスケット kw=rick owens price=10000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: ヒステリックグラマー ナイロンジャケット 両面ビックロ入り  kw=hysteric glamour price=54000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
