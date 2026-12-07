@@ -1,30 +1,4 @@
     vs 934301278 -> False
-item: Rick Owens ジオバスケット2016 オリーブ kw=rick owens price=125000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 2000s archive LGB リアルムートンフライトキ kw=lgb price=52980
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: HYSTERIC GLAMOUR ヒステリックグラマー　ジッ kw=hysteric glamour price=11000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: ヒステリックグラマー スキニー スタッズ デニム ジーンズ  kw=hysteric glamour price=5800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-=== run at 2026-12-07 05:01:27 UTC ===
-new items: 9, subscribers: 3
-  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
-  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
-  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
-item: Rick Owens 16AW Army Lace-up b kw=rick owens price=230000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: 即日発送 Cargo coating pants opium kw=rick owens price=13800
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1969,32 @@ item: Rick Owens DRKSHDW ジャンボレース 41 kw=rick owens price=49980
     vs 2034814464 -> False
     vs 934301278 -> False
 item: ヒステリックグラマー　トラックジャケット　袖ロゴ　刺繍 kw=hysteric glamour price=19999
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-07 16:01:25 UTC ===
+new items: 5, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: ナンバーナイン02AW、デニム kw=number (n)ine price=36000
+    vs 1444559584 -> True
+    notify result: ERROR: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: UNDERCOVER スウェット 新品　3(L) . kw=undercover price=22000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 25SS Rick Owens ジャンボフライトブルゾン ブ kw=rick owens price=89800
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: L.G.B. ダメージデニムパンツ ブラック kw=lgb price=110000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: ★レア★希少★　HYSTERIC GLAMOUR　ロゴ＆スマ kw=hysteric glamour price=12000
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
