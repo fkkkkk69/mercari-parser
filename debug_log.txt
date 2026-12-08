@@ -1,12 +1,3 @@
-    vs 934301278 -> False
-item: UNDERCOVER(アンダーカバー)25AW ウール縮絨チ kw=undercover price=29914
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Supreme シュプリーム UNDERCOVER アンダー kw=undercover price=61765
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: UNDERCOVER アンダーカバー Uプリント Tシャツ  kw=undercover price=5600
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1986,15 @@ new items: 1, subscribers: 3
   sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
   sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
 item: Rick Owens NEUETEC BLAZER kw=rick owens price=350000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-08 22:46:29 UTC ===
+new items: 1, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: jentlouis resin coated flare d kw=rick owens price=23000
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
