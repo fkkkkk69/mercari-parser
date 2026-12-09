@@ -1,29 +1,4 @@
     vs 934301278 -> True
-    notify result: ERROR: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-item: HYSTERIC GLAMOUR ヒステリックグラマー　スウ kw=hysteric glamour price=7500
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-=== run at 2026-12-08 13:01:34 UTC ===
-new items: 14, subscribers: 3
-  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
-  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
-  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
-item: 偽りの王 ナンバーナイン／歓喜の歌　4枚 kw=number (n)ine price=300
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: GU UNDERCOVER ジャガードセーターアンダーカバー kw=undercover price=6000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: GU x UNDERCOVER トラックジャケット ブラック kw=undercover price=3500
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
     notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
 item: GU ジーユー　アンダーカバー　シャツ　柄　アート　デザイン kw=undercover price=2000
     vs 1444559584 -> False
@@ -1995,6 +1970,31 @@ item: Rick owens リックオウエンス ボラン似 フレア Y kw=rick owens
     vs 2034814464 -> False
     vs 934301278 -> False
 item: まつこさま専用 kw=hysteric glamour price=12000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-09 07:01:25 UTC ===
+new items: 5, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: UNDERCOVER(アンダーカバー)17SS THE SP kw=undercover price=11990
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens REV LEATHER JEANS 4 kw=rick owens price=148000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: rick owens drkshdw geth jeans  kw=rick owens price=53600
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: kmrii 14thaddiction LGB ファー スタ kw=lgb price=28900
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR スパンコール パーカー kw=hysteric glamour price=10380
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
