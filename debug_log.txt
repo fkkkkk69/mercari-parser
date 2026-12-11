@@ -1,17 +1,3 @@
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: GU undercover ハイカットスニーカー　靴　黒　ブ kw=undercover price=5990
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: GU×UNDERCOVER 2024AW ヘビーウェイトスウ kw=undercover price=1400
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
 item: Rick Owens DRKSHDW トートバッグ kw=rick owens price=1800
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1998,3 +1984,17 @@ item: ヒステリックグラマー WOMAN BANANAワッペン オー kw=hysteric
     vs 2034814464 -> False
     vs 934301278 -> True
     notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+=== run at 2026-12-11 00:01:30 UTC ===
+new items: 2, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: 私物 キムタク着 NUMBER (N)INE ナンバーナイン kw=number (n)ine price=58000
+    vs 1444559584 -> True
+    notify result: ok
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR(ヒステリックグラマー)SE kw=hysteric glamour price=15645
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
