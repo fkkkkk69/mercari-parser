@@ -1,34 +1,3 @@
-item: ナンバーナイン　noir期　レザーロングコート　訳あり　サイ kw=number nine price=94000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: ナンバーナイン　メディコム・トイ　ミッキー　フィギュア　ディ kw=number nine price=14400
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 【希少】NUMBER(N)INEナンバーナイン　セットアップ kw=number nine price=16500
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 3 新品 NUMBER NINE ダメージカーディガン ピン kw=number nine price=16000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: archive/NUMBER ニット帽 バルーンニットキャッ kw=number nine price=17470
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 【POLENE】ナンバーナイン ミニ チョーク kw=number nine price=48000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: NUMBER(N)INE 02AW 本人期 ジョージ期 ブッ kw=number nine price=17990
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: ナンバーナイン シュプリーム スウェットパンツ レオパード  kw=number nine price=27999
-    vs 1444559584 -> False
-    vs 2034814464 -> False
     vs 934301278 -> False
 item: NUMBER(N)INE-アシンメトリーダメージシャツ kw=number nine price=16800
     vs 1444559584 -> False
@@ -1995,6 +1964,37 @@ new items: 1, subscribers: 3
   sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
   sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
 item: Levi's × UNDERCOVER 501 新品33×3 kw=undercover price=22800
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-14 17:01:27 UTC ===
+new items: 6, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: ryechasin ハートトライバル hoodie numb kw=number (n)ine price=21000
+    vs 1444559584 -> True
+    notify result: ERROR: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: n(n) BY NUMBER (N)INE ジップアップブル kw=number (n)ine price=15800
+    vs 1444559584 -> True
+    notify result: ok
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: リックオウエンス　Y2K テック レザーパンツ 平本蓮　op kw=rick owens price=7500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens MEGA BUMPER GEOBASK kw=rick owens price=120000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: L.G.B. メタリック ボクサーパーカー ブラック siz kw=lgb price=62000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Hysteric Glamour チビT アフロガール 平成 kw=hysteric glamour price=9800
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
