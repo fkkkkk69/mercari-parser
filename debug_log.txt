@@ -1,13 +1,3 @@
-    vs 934301278 -> False
-item: NUMBER(N)INE-アシンメトリーダメージシャツ kw=number nine price=16800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: NUMBER (N)INE 本人期 07SS グランジデニム kw=number nine price=39800
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: ナンバーナイン 09ss プルオーバードレスシャツ　長袖シャ kw=number nine price=23500
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1996,5 +1986,15 @@ item: L.G.B. メタリック ボクサーパーカー ブラック siz kw=lgb pr
     vs 934301278 -> False
 item: Hysteric Glamour チビT アフロガール 平成 kw=hysteric glamour price=9800
     vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-14 17:16:26 UTC ===
+new items: 1, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: THE HIGH STREETS 9thツアーTシャツNUM kw=number (n)ine price=14000
+    vs 1444559584 -> True
+    notify result: ok
     vs 2034814464 -> False
     vs 934301278 -> False
