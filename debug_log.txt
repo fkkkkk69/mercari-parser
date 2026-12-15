@@ -1,30 +1,3 @@
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: rick owens creatch cargo pods  kw=rick owens price=60000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: RICK OWENS × Dr.Martens UK5 EU kw=rick owens price=60000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Dr. Martens x Rick Owens ブーツ kw=rick owens price=73500
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Rickowens like highneck asymme kw=rick owens price=7900
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: L.G.B. fur hoodie パーカー　ファー kw=lgb price=93000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: HYSTERIC GLAMOUR ヒステリックミニ 巾着 箱 kw=hysteric glamour price=2000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
 item: HYSTERIC GLAMOUR チェック 長袖シャツ y2 kw=hysteric glamour price=3000
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1968,33 @@ item: 新品☘️ヒスガール缶バッジ☘️HYSTERIC GLAMOU kw=hysteric g
     vs 934301278 -> True
     notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
 item: Hysteric Glamour ショールカラー ニット カ kw=hysteric glamour price=8500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-15 06:16:33 UTC ===
+new items: 5, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: NUBER(N)INE / テーラージャケット kw=number (n)ine price=25000
+    vs 1444559584 -> True
+    notify result: ok
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 希少 01ss number (n)ine テーラードジャケ kw=number (n)ine price=450000
+    vs 1444559584 -> True
+    notify result: ok
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: レザージャケット ダブルライダース ブラック kw=number nine price=34000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens ラモーンズ　ハイカットスニーカー ブラ kw=rick owens price=120000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERICGLAMOURロゴ入りダウンジャケサークルガ kw=hysteric glamour price=43800
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
