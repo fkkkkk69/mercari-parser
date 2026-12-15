@@ -1,16 +1,3 @@
-item: HYSTERIC GLAMOUR Tシャツ ホワイト ヒステ kw=hysteric glamour price=6700
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: HYSTERIC GLAMOUR Tシャツ Lサイズ kw=hysteric glamour price=12999
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-=== run at 2026-12-15 08:31:23 UTC ===
-new items: 9, subscribers: 3
-  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
-  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
   sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
 item: UNDERCOVER アンダーカバー カシミヤマフラー 迷彩 kw=undercover price=19800
     vs 1444559584 -> False
@@ -1998,3 +1985,16 @@ item: [レア]ヒステリックグラマー/モッズコート kw=hysteric glam
     vs 934301278 -> False
 === run at 2026-12-15 17:46:31 UTC ===
 no new items
+=== run at 2026-12-15 18:01:23 UTC ===
+new items: 2, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: LGB スカルパッチデニム 26 kw=lgb price=57000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 00's archive 変形 ファー ジャケット LGB  kw=lgb price=13900
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
