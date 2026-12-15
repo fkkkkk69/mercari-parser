@@ -1,34 +1,3 @@
-item: HYSTERIC GLAMOUR Tシャツ ホワイト L kw=hysteric glamour price=5500
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: Hysteric Glamour メッシュキャップ 帽子 kw=hysteric glamour price=8500
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-=== run at 2026-12-14 09:46:31 UTC ===
-new items: 14, subscribers: 3
-  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
-  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
-  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
-item: 【購入前コメント必須】n(n) BY NUMBER (N)I kw=number (n)ine price=7000
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: NUMBER (N)INE × 泰八郎謹製 メガネ kw=number (n)ine price=20000
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: NUMBER (N)INE パーカー グリーン プルオーバー kw=number (n)ine price=9990
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: NUMBER NINE スーツ　上下　セットアップ　灰　M相 kw=number nine price=18220
-    vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
 item: UNDERCOVER FRAGMENT inception( kw=undercover price=22999
@@ -1994,6 +1963,37 @@ item: Hysteric glamour SEE NO EVIL ス kw=hysteric glamour price=16800
     vs 2034814464 -> False
     vs 934301278 -> False
 item: HYSTERIC GLAMOUR HYSロゴ 犬プリント カ kw=hysteric glamour price=7300
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+=== run at 2026-12-15 02:46:34 UTC ===
+new items: 6, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: GU × UNDERCOVER アンダーカバー ミリタリーシ kw=undercover price=2500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: UNDERCOVER Kurosawa Film Studi kw=undercover price=31000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: アンダーカバー×ヴァレンティノ タートルネックニットセーター kw=undercover price=15999
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: UNDERCOVERISM（アンダーカバーイズム）21AW  kw=undercover price=27500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: DET BLEV SENT コーティング フレアデニム kw=rick owens price=62000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR プラスチックケース　おまけ kw=hysteric glamour price=2300
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> True
