@@ -1,25 +1,3 @@
-  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
-  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
-  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
-item: NUMBER(N)INE×JAMHOMEMADE スカルリン kw=number (n)ine price=20000
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 激レア！2017AW GYAKUSOU “DOUBLE KN kw=undercover price=24800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: THOM YORKE トムヨーク ツアー会場限定グッズ パー kw=undercover price=12800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: UNDERCOVER チェック柄 イージーパンツ kw=undercover price=15000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 激レア！2010SS UNDERCOVER “水面転写プリン kw=undercover price=24800
-    vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
 item: Rick Owens レザー ラモーンズ（ノーマルシューレー kw=rick owens price=80000
@@ -1994,6 +1972,28 @@ item: 新品　未使用　タグ付　ヒステリックグラマー　ヒス�
     vs 2034814464 -> False
     vs 934301278 -> False
 item: HYSTERIC GLAMOUR ボーダーカーディガン S kw=hysteric glamour price=7999
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+=== run at 2026-12-15 01:46:33 UTC ===
+new items: 4, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: Rick Owens バウハウス似のパンツ tra ora  kw=rick owens price=10000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens(リックオウエンス)22SS Soft  kw=rick owens price=49681
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens×Dr.Martens1460 DMXL kw=rick owens price=179900
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: ヒステリックグラマー メンズクルーソックス正規品日本製 kw=hysteric glamour price=2400
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> True
