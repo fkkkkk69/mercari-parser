@@ -1,12 +1,3 @@
-  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
-  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
-item: Number (N)ine 牙モチーフ タッセルピン kw=number (n)ine price=10000
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: UNDERCOVER ウールニット kw=undercover price=34000
-    vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
 item: Rick owens BOLANS BOOTCUT デニム  kw=rick owens price=130000
@@ -1998,3 +1989,12 @@ item: y2k 00s お兄系 サソリ ネックレス 蠍 平成 ifs kw=lgb price=70
     vs 2034814464 -> False
     vs 934301278 -> True
     notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+=== run at 2026-12-17 22:31:23 UTC ===
+new items: 1, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: 未使用✨Hysteric Glamour V.I.P. 長袖 kw=hysteric glamour price=12888
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
