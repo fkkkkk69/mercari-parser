@@ -1,13 +1,3 @@
-item: ナンバーナイン キャップ Takahiro Miyashit kw=number (n)ine price=20000
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: NUMBER (N)INE 07AW レザージャケット kw=number (n)ine price=175000
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: GU×UNDERCOVER ミッキー パジャマ セットアップ kw=undercover price=1500
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1994,6 +1984,16 @@ item: Rick Owens MASTODON CARGO 50 D kw=rick owens price=50000
     vs 2034814464 -> False
     vs 934301278 -> False
 item: HYSTERIC GLAMOUR ステッカー セット kw=hysteric glamour price=1070
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+=== run at 2026-12-18 21:01:51 UTC ===
+new items: 1, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: HYSTERIC GLAMOUR See No Evil T kw=hysteric glamour price=7000
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> True
