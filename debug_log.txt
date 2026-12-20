@@ -1,13 +1,3 @@
-=== run at 2026-12-20 08:01:34 UTC ===
-new items: 11, subscribers: 3
-  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
-  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
-  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
-item: 新品未使用 FRUIT OF THE LOOM NUMBER kw=number (n)ine price=1900
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: number nine denim SS08 ハート涙　顔料 kw=number (n)ine price=35300
     vs 1444559584 -> True
     notify result: ok
@@ -1998,3 +1988,13 @@ item: HYSTERIC GLAMOUR ニットマフラー ユニセック kw=hysteric glamour
     vs 934301278 -> False
 === run at 2026-12-20 21:16:28 UTC ===
 no new items
+=== run at 2026-12-20 21:31:33 UTC ===
+new items: 1, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: NUMBER (N)INE バルーンニットキャップ　ネイビー kw=number nine price=17000
+    vs 1444559584 -> True
+    notify result: ok
+    vs 2034814464 -> False
+    vs 934301278 -> False
