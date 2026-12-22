@@ -1,24 +1,3 @@
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 新品未使用 undercover ジップパーカー レッド M kw=undercover price=25200
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: ジーユーアンダーカバーヒートパデッドコンバーチブルコートUN kw=undercover price=4680
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: 新品タグ付 GU UNDERCOVER ジップポケットパンツ kw=undercover price=3480
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: UNDERCOVER(アンダーカバー)IGSWEAT UND kw=undercoverism price=17926
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: Rick Owens ジオバス kw=rick owens price=66000
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1974,27 @@ item: ヒステリックグラマー ガールプリント メッシュキャッ
     vs 934301278 -> True
     notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
 item: 【美品★】HYSTERIC GLAMOUR メッシュキャップ kw=hysteric glamour price=8500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-22 07:31:29 UTC ===
+new items: 4, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: JohnUNDERCOVER 古着 ポーカーズ y2k アー kw=undercover price=8900
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Rick Owens テーラードジャケット PERFORMA kw=rick owens price=95000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR ヒステリックグラマー 日本 kw=hysteric glamour price=10800
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 未使用 HYSTERIC GLAMOUR GUITAR ca kw=hysteric glamour price=12999
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
