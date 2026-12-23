@@ -1,21 +1,4 @@
     vs 934301278 -> False
-item: 新品 逆走 ナイキ アンダーカバー NIKE underco kw=undercover price=24800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: undercover UP1D4F01-1 ブラック スリッ kw=undercover price=7900
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: 【超希少/90s】アンダーカバー　兵器総柄　レーヨンシャツ　 kw=undercover price=28000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: UNDERCOVER 04SS LANGUID期 変形レザー kw=undercover price=33000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: 昔のundercover コーデュロイ・ロング・ジャケット　 kw=undercover price=29800
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1978,23 @@ new items: 1, subscribers: 3
   sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
   sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
 item: RICK OWENS Brad T' cotton, cre kw=rick owens price=33100
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-23 21:31:29 UTC ===
+new items: 3, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: UNDERCOVER チェック柄切替ブラウス kw=undercover price=15000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: hysteric glamour wind and sea  kw=hysteric glamour price=97000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR ジップアップパーカー レッ kw=hysteric glamour price=10999
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
