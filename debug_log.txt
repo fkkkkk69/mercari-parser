@@ -1,13 +1,3 @@
-item: GENERAL RESEARCH《34》HYSTERIC G kw=hysteric glamour price=49800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: ヒステリックグラマー HYSTERICGLAMOUR スカジ kw=hysteric glamour price=43000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: ヒステリックス パンダ刺繍 襟付きニット ピンク イギリス製 kw=hysteric glamour price=18000
-    vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
 item: HYSTERIC GLAMOUR HALF SKULL CA kw=hysteric glamour price=11900
@@ -1996,5 +1986,15 @@ item: 【年末セール】ヒステリックグラマー　ブラウンパー�
     vs 934301278 -> False
 item: CASIO G-SHOCK HYSTERIC GLAMOUR kw=hysteric glamour price=18500
     vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2026-12-26 02:31:29 UTC ===
+new items: 1, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: ナンバーナイン　ワッフルロングスリーブ Tシャツ kw=number (n)ine price=10000
+    vs 1444559584 -> True
+    notify result: ok
     vs 2034814464 -> False
     vs 934301278 -> False
