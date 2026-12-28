@@ -1,25 +1,3 @@
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: HYSTERIC GLAMOUR HR加工 Y2K セルビッ kw=hysteric glamour price=15990
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: HYSTERIC GLAMOUR スタジャン 刺繍ワッペン kw=hysteric glamour price=51000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-=== run at 2026-12-28 06:16:24 UTC ===
-new items: 31, subscribers: 3
-  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
-  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
-  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
-item: 【即購入可】NUMBER (N)INE　ジップアップパーカー kw=number (n)ine price=6800
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 新品❗️RICK OWENS DRKSHDW Geth Be kw=rick owens price=125000
-    vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
 item: コーティングスキニーデニム archive rickowen kw=rick owens price=15000
@@ -1998,3 +1976,25 @@ item: L.G.B. スキニーデニムパンツ ブラック kw=lgb price=40000
     vs 934301278 -> False
 === run at 2026-12-28 19:01:27 UTC ===
 no new items
+=== run at 2026-12-28 19:16:43 UTC ===
+new items: 4, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: UNDERCOVERISM カモフラージュ柄 ネクタイ kw=undercoverism price=5200
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: RICK OWENS DRKSHDW MEGA BUMPER kw=rick owens price=30000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 本日限定最安値HYSTERIC GLAMOUR パーカー ブ kw=hysteric glamour price=11000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR Snake Loopスタッ kw=hysteric glamour price=15200
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
