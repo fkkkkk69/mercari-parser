@@ -1,21 +1,3 @@
-item: コーティングスキニーデニム archive rickowen kw=rick owens price=15000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Rick Owens GEOBASKET size43 希少 kw=rick owens price=99999
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Dr. Martens x Rick Owens 26.5c kw=rick owens price=75000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 2012 Rick Owens GEOBASKET size kw=rick owens price=120000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 激安　RICK OWENS DRKSHDW VINTAGE  kw=rick owens price=60000
-    vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
 item: rick owens geobasket 42 25ss kw=rick owens price=170000
@@ -1998,3 +1980,21 @@ item: HYSTERIC GLAMOUR Snake Loopスタッ kw=hysteric glamour price=15200
     vs 934301278 -> False
 === run at 2026-12-28 19:31:36 UTC ===
 no new items
+=== run at 2026-12-28 19:46:28 UTC ===
+new items: 3, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: HYSTERIC MINI スウェット トレーナー グレー kw=hysteric glamour price=6800
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: HYSTERIC GLAMOUR BE@RTEE コラボイシ kw=hysteric glamour price=15800
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR メッシュキャップ 帽子 kw=hysteric glamour price=8800
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
