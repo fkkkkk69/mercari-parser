@@ -1,13 +1,3 @@
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: HIGH DENSITY NYLON HOODED JACK kw=number nine price=28500
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: ナンバーナイン Blend Comics しおからにがい き kw=number nine price=715
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
     notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
 item: NUMBER(N)INE AW05 ハイブリッドジャケット  kw=number nine price=385655
     vs 1444559584 -> False
@@ -1998,3 +1988,13 @@ item: UNDERCOVER FRAGMENT モヘアカーディガン　 kw=undercover price=660
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
+=== run at 2026-12-31 19:01:27 UTC ===
+new items: 1, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: GU×UNDERCOVER MA-1 ブルゾン　タグ付き kw=undercover price=4500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
