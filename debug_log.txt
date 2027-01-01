@@ -1,12 +1,3 @@
-  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
-item: Number (N)ine ナンバーナイン 音符柄 テーラー kw=number (n)ine price=23000
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: ⭐︎まな様専用⭐︎ナンバーナイン04 AW テーラードジャケ kw=number (n)ine price=45000
-    vs 1444559584 -> True
-    notify result: ok
     vs 2034814464 -> False
     vs 934301278 -> False
 item: ナンバーナイン フェザーファーヤーン シャギー ニット ボー kw=number (n)ine price=25000
@@ -1995,6 +1986,15 @@ item: Supreme UNDERCOVER 23SS Hooded kw=undercover price=12555
     vs 2034814464 -> False
     vs 934301278 -> False
 item: RICK OWENS 26FW GIMP JKTダウンジャケ kw=rick owens price=185000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2027-01-01 00:01:24 UTC ===
+new items: 1, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: Colette x HERVE CHAPELIER × UN kw=undercover price=68000
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
