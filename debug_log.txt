@@ -1,49 +1,5 @@
     vs 2034814464 -> False
     vs 934301278 -> False
-item: Undercover アンダーカバー Sweatshirt  kw=undercover price=19201
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 極美品 UNDERCOVER アンダーカバー パッチワーク  kw=undercover price=124740
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: UNDERCOVER RECORDS コーチジャケット M  kw=undercover price=9900
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: ハイファッション 2004年12月号 マルタンマルジェラ リ kw=rick owens price=2800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 00s Archive TATE HOMME kw=rick owens price=8900
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: GOAR archive SBH STRAIGHT SELV kw=rick owens price=18999
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Rick Owens × Dr.Martens 1460 ブ kw=rick owens price=65000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 00s Archive TATE HOMME kw=rick owens price=8400
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: 00s Archive TATE HOMME kw=rick owens price=7900
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Mr.WH DOUBLE CARGO カーゴベラ Rick  kw=rick owens price=4555
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: ハイカットスニーカー ダメージ加工 archive y2k kw=rick owens price=15999
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: Hysteric Glamour スカル ヒスガールロングス kw=hysteric glamour price=10900
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1951,50 @@ item: ヒステリックグラマー 新品 ニット 膝丈 ワンピース フ
     vs 2034814464 -> False
     vs 934301278 -> False
 item: 【未使用】キャップ #7 kw=hysteric glamour price=8500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2027-01-01 08:46:29 UTC ===
+new items: 9, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: Number (N)ine Tシャツ ブラック kw=number (n)ine price=5000
+    vs 1444559584 -> True
+    notify result: ok
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: UNDERCOVER 伊勢丹 KOSMIK CHILDREN kw=undercover price=12500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: rick owensリックオウエンス XL刺繍 ブラック パ kw=rick owens price=13900
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 新品未使用美品Rick Owensブラック カーゴパンツMサ kw=rick owens price=40000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: RICK owens drkshdw リックオウエンス スニ kw=rick owens price=35000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 【NCR】L.G.B. pilots 4/4 kw=lgb price=888888
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: HYSTERIC GLAMOUR 40th レコードバッグ kw=hysteric glamour price=5500
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: HYSTERIC GLAMOUR ジップアップ ジャージ パ kw=hysteric glamour price=2000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: 激レア☆試着のみ☆ヒステリックグラマープリマロフト モッズコ kw=hysteric glamour price=19800
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
