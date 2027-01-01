@@ -1,49 +1,5 @@
     vs 2034814464 -> False
     vs 934301278 -> False
-item: NUMBER (N)INE ナンバーナイン エンブレム パー kw=number (n)ine price=19800
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: NUMBER (N)INE ロンTシャツ　 ダメージ加工　0 kw=number (n)ine price=48000
-    vs 1444559584 -> True
-    notify result: ok
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: LGBルグランブルージャンプスーツつなぎオールインワンL.G kw=lgb price=24900
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: hysteric glamour アウター　プリマロフト kw=hysteric glamour price=24800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: HYSTERIC GLAMOUR x GDC スタジャン ブ kw=hysteric glamour price=140000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: Supreme HYSTERIC GLAMOUR Denim kw=hysteric glamour price=11000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-=== run at 2027-01-01 03:01:26 UTC ===
-new items: 7, subscribers: 3
-  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
-  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
-  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
-item: 【新品未使用・タグ付】GU × UNDERCOVER ジップ kw=undercover price=1800
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> True
-    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
-item: UNDERCOVER 14SS トートバッグ アンダーカバー kw=undercover price=17000
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
-item: エヌハリウッド ×アンダーカバー UNDERCOVER  2 kw=undercover price=17050
-    vs 1444559584 -> False
-    vs 2034814464 -> False
-    vs 934301278 -> False
 item: Rick Owens Bud ショートパンツ kw=rick owens price=30000
     vs 1444559584 -> False
     vs 2034814464 -> False
@@ -1995,6 +1951,50 @@ item: HYSTERIC GLAMOUR ニットパーカー パープル  kw=hysteric glamour p
     vs 2034814464 -> False
     vs 934301278 -> False
 item: 新品タグ付き　HYSTERIC GLAMOUR ヒスガール　 kw=hysteric glamour price=28000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+=== run at 2027-01-01 14:46:45 UTC ===
+new items: 9, subscribers: 3
+  sub 1444559584: brands=['number (n)ine'], price=10-10000000000000, active=True
+  sub 2034814464: brands=['number nine', 'undercover', 'undercoverism', 'rick owens'], price=None-None, active=True
+  sub 934301278: brands=['undercover', 'lgb', 'number nine', 'hysteric glamour'], price=None-None, active=True
+item: 新品未使用 ナンバーナイン ワッペンカーディガン サイズ2  kw=number nine price=22800
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: archive but beautiful Ⅱ期 UNDER kw=undercover price=358000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: UNIQLO アンダーカバー ユニクロ コラボ Pコート M kw=undercover price=4480
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: 【希少】Rick Owens BOLAN BOOTCUT kw=rick owens price=67000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: Dr. Martens QUAD MEGALACE MULE kw=rick owens price=45000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: 新品 リックオウエンス ダークシャドウ BERLIN パンツ kw=rick owens price=33000
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> False
+item: スカル Vネック Tシャツ 髑髏 カーキー LGB ifsi kw=lgb price=5999
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: HYSTERIC GLAMOUR 長袖シャツ ネイビー kw=hysteric glamour price=7700
+    vs 1444559584 -> False
+    vs 2034814464 -> False
+    vs 934301278 -> True
+    notify result: ERROR: A request to the Telegram API was unsuccessful. Error code: 403. Description: Forbidden: bot was blocked by the user
+item: HYSTERIC GLAMOUR × RAMONES スカジ kw=hysteric glamour price=16900
     vs 1444559584 -> False
     vs 2034814464 -> False
     vs 934301278 -> False
